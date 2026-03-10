@@ -1,0 +1,4 @@
+C:\Users\ALUNO\source\repos\solução\obj\Debug\net10.0\solução.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALUNO\source\repos\solução\obj\Debug\net10.0\solução.AssemblyInfoInputs.cache
+C:\Users\ALUNO\source\repos\solução\obj\Debug\net10.0\solução.AssemblyInfo.cs
+C:\Users\ALUNO\source\repos\solução\obj\Debug\net10.0\solução.csproj.CoreCompileInputs.cache
